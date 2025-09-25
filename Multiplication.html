@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Multiplication</h2>
+<input id="a" type="number" placeholder="Enter first number">
+<input id="b" type="number" placeholder="Enter second number">
+<button onclick="multiply()">Multiply</button>
+<p id="result"></p>
+
+<script>
+function multiply() {
+    let x = document.getElementById("a").value;
+    let y = document.getElementById("b").value;
+    document.getElementById("result").innerText = "Result: " + (x * y);
+}
+</script>
+</body>
+</html>
